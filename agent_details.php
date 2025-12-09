@@ -1,6 +1,6 @@
 <script>
 	if (!localStorage.getItem('userInfo')) {
-		window.location.href = 'http://localhost:8000/#/login';
+		window.location.href = 'http://20.84.58.254/#/login';
 	}
 	else{
 		let alldet = localStorage.getItem('userInfo');
@@ -18,7 +18,7 @@
 		.then(response => response.json())
 		.then(data => {
 			if(data.res != '1'){
-				window.location.href = 'http://localhost:8000/';
+				window.location.href = 'http://20.84.58.254/';
 			}
 			else{
 				let date = new Date();
@@ -28,7 +28,7 @@
 			}
 		})
 		.catch(error => {
-			window.location.href = 'http://localhost:8000/';
+			window.location.href = 'http://20.84.58.254/';
 		});
 	}
 </script>

@@ -39,12 +39,12 @@
 						
 						$data[0]['typeID'] = 3;
 						$data[0]['name'] = 'Self-service Customer Service';
-						$data[0]['url'] = 'http://service.3colorguru.com/?datablock=' . urlencode($author) . '&language=en&website=https%253A%252F%252Faladdinngame.xyz';
+						$data[0]['url'] = 'http://service.Rajmoney.in/?datablock=' . urlencode($author) . '&language=en&website=https%253A%252F%252Faladdinngame.xyz';
 						$data[0]['sort'] = 2;
 						
 						$data[1]['typeID'] = 3;
 						$data[1]['name'] = 'Self-service Bonus Service';
-						$data[1]['url'] = 'http://service.3colorguru.com/?datablock=' . urlencode($author) . '&language=en&website=https%253A%252F%252Faladdinngame.xyz';
+						$data[1]['url'] = 'http://service.Rajmoney.in/?datablock=' . urlencode($author) . '&language=en&website=https%253A%252F%252Faladdinngame.xyz';
 						$data[1]['sort'] = 0;
 						
 						$res['data'] = $data;

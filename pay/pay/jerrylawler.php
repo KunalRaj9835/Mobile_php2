@@ -63,7 +63,7 @@ $urlInfo = htmlspecialchars(mysqli_real_escape_string($conn, $_GET['urlInfo']));
 		$myurl = 'https://sikkim999.site';
 		
 		if($shonusign == $sign && $theirurl == $myurl){
-			$url = "http://localhost:8000/admin/paynow";
+			$url = "http://20.84.58.254/admin/paynow";
 			
 			$merchantid = 'INDIANPAY10045';
 			$orderid = $serial;

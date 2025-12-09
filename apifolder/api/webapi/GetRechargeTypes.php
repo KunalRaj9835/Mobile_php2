@@ -42,7 +42,7 @@
 					$sesresult=$conn->query($sesquery);
 					$sesnum = mysqli_num_rows($sesresult);
 					if($sesnum == 1){
-						$sites = 'http://localhost:8000';
+						$sites = 'http://20.84.58.254';
 						
 						if ($payid == 2) {
     $data["rechargetypelist"]["0"]["payTypeID"] = (int)"1023";

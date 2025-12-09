@@ -66,7 +66,7 @@ $urlInfo = htmlspecialchars(mysqli_real_escape_string($conn, $_GET['urlInfo']));
 		
 		$urlarr = explode (",", $urlInfo);
 		$theirurl = $urlarr[0];
-		$myurl = 'http://localhost:8000';
+		$myurl = 'http://20.84.58.254';
 		
 		if($shonusign == $sign && $theirurl == $myurl){
 ?>

@@ -958,7 +958,7 @@
             },
             beforeCreate: function () {
               if (localStorage.getItem("userInfo") === null) {
-				window.location.href = "http://localhost:8000/#/login";
+				window.location.href = "http://20.84.58.254/#/login";
 			  }
             },
             created: function () {
@@ -992,7 +992,7 @@
                 (this.username = (JSON.parse(localStorage.getItem('userInfo')).mobile).substring(2)),
                   O()
                     .get(
-                      "http://localhost:8000/jet/trova/src/api/me.php?action=getuserinfo&user=" +
+                      "http://20.84.58.254/jet/trova/src/api/me.php?action=getuserinfo&user=" +
                         this.username
                     )
                     .then((e) => {

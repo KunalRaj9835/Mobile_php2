@@ -43,13 +43,13 @@
 					if($sesnum == 1){
 $data["list"][0]["bannerTitle"] = "First Deposit Bonus";
 $data["list"][0]["bannerID"] = 71;
-$data["list"][0]["bannerUrl"] = "http://localhost:8000/edited/Banner_20240514165423aviator.jpg";
+$data["list"][0]["bannerUrl"] = "http://20.84.58.254/edited/Banner_20240514165423aviator.jpg";
 $data["list"][0]["jumpType"] = 2;
 $data["list"][0]["contents"] = "/activity/FirstRecharge";
 
 $data["list"][1]["bannerTitle"] = "Invitation Bonus";
 $data["list"][1]["bannerID"] = 62;
-$data["list"][1]["bannerUrl"] = "http://localhost:8000/edited/Banner_20240514165423daily.jpg";
+$data["list"][1]["bannerUrl"] = "http://20.84.58.254/edited/Banner_20240514165423daily.jpg";
 $data["list"][1]["jumpType"] = 2;
 $data["list"][1]["contents"] = "/main/InvitationBonus";
 
@@ -57,19 +57,19 @@ $data["list"][1]["contents"] = "/main/InvitationBonus";
 
 $data["list"][2]["bannerTitle"] = "Lucky Spin To Win Iphone 16 Pro Max";
 $data["list"][2]["bannerID"] = 59;
-$data["list"][2]["bannerUrl"] = "http://localhost:8000/edited/Banner_20240514165423VipReward.jpg";
+$data["list"][2]["bannerUrl"] = "http://20.84.58.254/edited/Banner_20240514165423VipReward.jpg";
 $data["list"][2]["jumpType"] = 2;
 $data["list"][2]["contents"] = "/activity/Turntable";
 
 $data["list"][3]["bannerTitle"] = "Daily Bonus Until 1 CRORE";
 $data["list"][3]["bannerID"] = 69;
-$data["list"][3]["bannerUrl"] = "http://localhost:8000/edited/Banner_2024051416542strake.jpg";
+$data["list"][3]["bannerUrl"] = "http://20.84.58.254/edited/Banner_2024051416542strake.jpg";
 $data["list"][3]["jumpType"] = 1;
 $data["list"][3]["contents"] = "";
 
 $data["list"][4]["bannerTitle"] = "Monthly VIP Bonus";
 $data["list"][4]["bannerID"] = 46;
-$data["list"][4]["bannerUrl"] = "http://localhost:8000/edited/Banner_20240514165423VipReward.jpg";
+$data["list"][4]["bannerUrl"] = "http://20.84.58.254/edited/Banner_20240514165423VipReward.jpg";
 $data["list"][4]["jumpType"] = 2;
 $data["list"][4]["contents"] = "/vip";
 

@@ -32,11 +32,11 @@
 				$data['isShowLotteryDragon'] = true;
 				$data['isSplitLocalEWallet'] = true;
 				$data['jackportMaxReswadAmount'] = 500;
-				$data['projectName'] = '3colorguru';
-				$data['projectLogo'] = 'http://localhost:8000/logo11.png';
+				$data['projectName'] = 'Rajmoney';
+				$data['projectLogo'] = 'http://20.84.58.254/logo11.png';
 				$data['languages'] = 'en|hd';
-				$data['webIco'] = 'http://localhost:8000/logo11.png';
-				$data['headLogo'] = 'http://localhost:8000/logo11.png';
+				$data['webIco'] = 'http://20.84.58.254/logo11.png';
+				$data['headLogo'] = 'http://20.84.58.254/logo11.png';
 				$data['dollarSign'] = '₹';
 				$data['upperOrLower'] = '0';
 				$data['defaultCurrentLanguage'] = 'en';

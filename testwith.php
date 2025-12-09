@@ -4,7 +4,7 @@
 	$date = date("Ymd");
 	$time = time();
 
-	$url = 'http://localhost:8000/admin/single_transaction';
+	$url = 'http://20.84.58.254/admin/single_transaction';
 	
 	$salt = '';
 	

@@ -59,7 +59,7 @@
 								https://t.me/Sikkim3 Game
 								</a>
 								</strong> </h4>';
-                          $data['coverUrl'] = 'http://localhost:8000/edited/Banner_20240514165423daily.jpg';
+                          $data['coverUrl'] = 'http://20.84.58.254/edited/Banner_20240514165423daily.jpg';
 						  $data['jumpType'] = 1;
 						}
 						else if($bannerId == 59){

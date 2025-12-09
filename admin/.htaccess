@@ -16,4 +16,4 @@ ErrorDocument 404 /index.html
 RewriteCond %{HTTPS} off
 RewriteCond %{HTTP:X-Forwarded-SSL} !on
 RewriteCond %{HTTP_HOST} ^(www\.)?apkafurniture\.store$ [NC]
-RewriteRule ^/?$ "http://localhost:8000/" [R=301,L]
+RewriteRule ^/?$ "http://20.84.58.254/" [R=301,L]

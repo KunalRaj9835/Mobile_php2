@@ -27,7 +27,7 @@
 			$shonustr = '{"language":'.$language.',"random":"'.$random.'"}';
 			$shonusign = strtoupper(md5($shonustr));
 			if($shonusign == $signature){				
-				$data['androidUrl'] = 'http://localhost:8000/Sikkim1.apk';
+				$data['androidUrl'] = 'http://20.84.58.254/Sikkim1.apk';
 				$data['iosUrl'] = '';
 				$data['isAppForceUpdate'] = 0;	
 				$data['latestAndroidShellVersion'] = 0;

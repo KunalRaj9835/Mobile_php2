@@ -37,7 +37,7 @@
 						$samasyephalitansa=$conn->query($samasye);
 						$samasyesreni = mysqli_fetch_array($samasyephalitansa);  */
 						
-						$data = "http://service.3colorguru.com/?datablock=" . urlencode($author) . "&language=en&website=https%253A%252F%252Faladdinngame.xyz";
+						$data = "http://service.Rajmoney.in/?datablock=" . urlencode($author) . "&language=en&website=https%253A%252F%252Faladdinngame.xyz";
 						
 						$res['data'] = $data;
 						$res['code'] = 0;

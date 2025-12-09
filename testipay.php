@@ -4,7 +4,7 @@
 	$date = date("Ymd");
 	$time = time();
 
-	$url = 'http://localhost:8000/admin/paynow';
+	$url = 'http://20.84.58.254/admin/paynow';
 	
 	$merchantid = 'INDIANPAY10045';
 	$orderid = 'sdfgfg48648536';

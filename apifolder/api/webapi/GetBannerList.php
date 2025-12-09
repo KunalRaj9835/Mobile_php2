@@ -29,34 +29,34 @@
 			$shonusign = strtoupper(md5($shonustr));
 			if($shonusign == $signature){
 				$data[0]['url'] = '';
-				$data[0]['bannerUrl'] = 'http://localhost:8000/banner/Aviator.jpg';
+				$data[0]['bannerUrl'] = 'http://20.84.58.254/banner/Aviator.jpg';
 				
 				$data[1]['url'] = '';
-				$data[1]['bannerUrl'] = 'http://localhost:8000/banner/Aviator.png';
+				$data[1]['bannerUrl'] = 'http://20.84.58.254/banner/Aviator.png';
 				
 				$data[2]['url'] = '';
-				$data[2]['bannerUrl'] = 'http://localhost:8000/banner/bann1.jpg';
+				$data[2]['bannerUrl'] = 'http://20.84.58.254/banner/bann1.jpg';
 				
 				$data[3]['url'] = '';
-				$data[3]['bannerUrl'] = 'http://localhost:8000/banner/bann.png';
+				$data[3]['bannerUrl'] = 'http://20.84.58.254/banner/bann.png';
 				
 				$data[4]['url'] = '';
-				$data[4]['bannerUrl'] = 'http://localhost:8000/banner/Chart.jpg';
+				$data[4]['bannerUrl'] = 'http://20.84.58.254/banner/Chart.jpg';
 				
 				$data[5]['url'] = '';
-				$data[5]['bannerUrl'] = 'http://localhost:8000/banner/Team-leader.jpg';
+				$data[5]['bannerUrl'] = 'http://20.84.58.254/banner/Team-leader.jpg';
 				
 				$data[6]['url'] = '';
-				$data[6]['bannerUrl'] = 'http://localhost:8000/banner/Checkin.jpg';
+				$data[6]['bannerUrl'] = 'http://20.84.58.254/banner/Checkin.jpg';
 				
 				$data[7]['url'] = '';
-			    $data[7]['bannerUrl'] = 'http://localhost:8000/banner/CONTENT.jpg';
+			    $data[7]['bannerUrl'] = 'http://20.84.58.254/banner/CONTENT.jpg';
 			    
 				$data[8]['url'] = '';
-				$data[8]['bannerUrl'] = 'http://localhost:8000/banner/bann1.jpg';
+				$data[8]['bannerUrl'] = 'http://20.84.58.254/banner/bann1.jpg';
 			
 				$data[9]['url'] = '';
-				$data[9]['bannerUrl'] = 'http://localhost:8000/banner/Invite.png';
+				$data[9]['bannerUrl'] = 'http://20.84.58.254/banner/Invite.png';
 			
 			
 			

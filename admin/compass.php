@@ -18,7 +18,7 @@
           </li>
           
           <li class="nav-item">
-            <a class="nav-link" href="https://serviceadmin.3colorguru.com/">
+            <a class="nav-link" href="https://serviceadmin.Rajmoney.in/">
               <i class="icon-box menu-icon"></i>
               <span class="menu-title">Service Centre</span>
             </a>

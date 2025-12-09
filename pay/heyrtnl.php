@@ -18,7 +18,7 @@
 	$order_id = $_GET['order_id'];
 	//$order_id = 'skywin7862024100117277847734032';
 	
-	$url = 'http://localhost:8000/admin/payinstatus?order_id='.$order_id;
+	$url = 'http://20.84.58.254/admin/payinstatus?order_id='.$order_id;
 	
 	$ch = curl_init($url);
 	curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
